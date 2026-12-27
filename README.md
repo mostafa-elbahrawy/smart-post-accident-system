@@ -2,6 +2,8 @@
 
 Post-crash response for vehicles: detect the crash, assess the people inside, stop the car, record the event, diagnose the damage, and call for help. Built as a working 1:20 scale prototype spread over six devices, with the crash decision made on a Raspberry Pi Pico and everything else coordinated by a Raspberry Pi 5.
 
+My role: I contributed across the full system as part of the project team.
+
 Graduation project, BSc Computers & Control Engineering, Suez Canal University, 2025. Graded A.
 
 ## The problem
@@ -131,7 +133,7 @@ The outside camera is an OV5647 on CSI, recorded with FFmpeg through libcamera i
 ## Achievements
 
 - Accepted for funding under **ITIDA's Graduation Project Support Program, Round 20**.
-- One of the **top four** Faculty of Engineering projects chosen to represent the college at Suez Canal University's Annual Student Research and Innovation Conference.
+- One of the **top three** Faculty of Engineering projects chosen to represent the college at Suez Canal University's Annual Student Research and Innovation Conference.
 - **1st place** in the poster competition at that conference, across all university participants.
 - **1st place** in the **Microsoft AI Startups Competition**.
 - A research paper on the work is **under review at IEEE**.
